@@ -33,7 +33,7 @@ import { RouterView } from 'vue-router';
     </div>
 </aside>
 
-<div class="pt-14 min-h-[calc(100vh-50px)] w-full bg-gray-200 relative overflow-auto lg:ml-56">
+<div class="pt-14 min-h-[calc(100vh-50px)] w-full bg-gray-200 relative overflow-auto lg:ml-56 lg:w-[calc(100%-14rem)]">
     <RouterView />
 </div>
 
