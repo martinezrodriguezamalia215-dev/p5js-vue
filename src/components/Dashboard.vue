@@ -25,7 +25,10 @@ import { RouterView } from 'vue-router';
     <div class="flex-1 flex flex-col min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
         <ul class="space-y-2 pb-2 pl-4">
             <li v-for="link in links" :key="link.to">
-                <Router-link :to="link.to" class="text-gray-700 hover:bg-gray-200 py-2 px-4 block">
+                <Router-link 
+                :to="`/${link.to}`"
+                active-class="font-semibold text-blue-600" 
+                class="text-gray-700 hover:bg-gray-200 py-2 px-4 block">
                     {{ link.name }}
                 </Router-link>
             </li>
