@@ -1,7 +1,7 @@
 import p5 from "p5"
 import { onMounted, onUnmounted, ref } from "vue"
 
-export const useP5 = (skechFn: (p:p5) => void) => {
+export const useP5 = (sketchFn: (p:p5) => void) => {
 
     const continens  = ref<HTMLDivElement | null>()
 
@@ -9,7 +9,7 @@ export const useP5 = (skechFn: (p:p5) => void) => {
 
     onMounted(() => {
         if (continens.value) {
-            instans = new p5(skechFn, continens.value)
+            instans = new p5(sketchFn, continens.value)
         }
     })
 
