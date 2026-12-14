@@ -8,6 +8,7 @@ import PlantillaBase from '../components/PlantillaBase.vue'
 import Ejemplo3 from '../components/Ejemplo3.vue'
 import Ejemplo4 from '../components/Ejemplo4.vue'
 import Ejemplo5 from '../components/Ejemplo5.vue'
+import Ejemplo6 from '../components/Ejemplo6.vue'
 
 
 
@@ -19,7 +20,8 @@ export const links = [
     {name: 'Ejemplo 2', to:"ejemplo-2", component:Ejemplo2},
     {name: 'Ejemplo 3', to:"ejemplo-3", component:Ejemplo3},
     {name: 'Ejemplo 4', to:"ejemplo-4", component:Ejemplo4},
-    {name: 'Ejemplo 5', to:"ejemplo-5", component:Ejemplo5}
+    {name: 'Ejemplo 5', to:"ejemplo-5", component:Ejemplo5},
+     {name: 'Ejemplo 6', to:"ejemplo-6", component:Ejemplo6}
 ]
 
 
